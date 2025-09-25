@@ -51,3 +51,4 @@
  GET /api/config 200 in 5155ms
  ○ Compiling /api/files ...
  ✓ Compiled /api/files in 2.3s (1001 modules)
+ GET /api/files?path=%2Fmnt%2Fc%2FUsers%2FGhazali%2FDownloads%2FGLM-CLI-window 200 in 2913ms
