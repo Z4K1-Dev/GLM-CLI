@@ -1,0 +1,14 @@
+{
+  "activeProvider": "glm-45-air-default",
+  "providers": [
+    {
+      "id": "glm-45-air-default",
+      "name": "GLM-4.5-Air",
+      "apiKey": "904de5f29e94465bbca649464e88a48c.vqnwSG9L4uUVyCOD",
+      "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+      "model": "glm-4.5-air",
+      "maxTokens": 4000,
+      "temperature": 0.7
+    }
+  ]
+}

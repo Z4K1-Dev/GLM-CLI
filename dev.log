@@ -1,0 +1,53 @@
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): server.ts src/**/*[39m
+[33m[nodemon] watching extensions: ts,tsx,js,jsx[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:4000
+> Socket.IO server running at ws://0.0.0.0:4000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 20.1s (988 modules)
+ GET / 200 in 22986ms
+ ○ Compiling /api/config ...
+ ✓ Compiled /favicon.ico in 3.3s (999 modules)
+ GET /favicon.ico 200 in 2249ms
+ GET /api/sessions 200 in 4177ms
+ GET /api/config 200 in 4177ms
+ ○ Compiling /api/files ...
+ ✓ Compiled /api/files in 1879ms (1001 modules)
+ GET /api/files?path=%2Fmnt%2Fc%2FUsers%2FGhazali%2FDownloads%2FGLM-CLI-window 200 in 2245ms
+ GET / 200 in 411ms
+ GET /api/sessions 200 in 124ms
+ GET /api/config 200 in 188ms
+ GET /api/files?path=%2Fmnt%2Fc%2FUsers%2FGhazali%2FDownloads%2FGLM-CLI-window 200 in 74ms
+ GET /favicon.ico 200 in 88ms
+ POST /api/sessions 201 in 68ms
+ ○ Compiling /api/providers ...
+ ✓ Compiled /api/providers in 3.6s (1017 modules)
+ GET /api/providers 200 in 4007ms
+ GET / 200 in 642ms
+ GET /api/providers 200 in 61ms
+ GET /api/providers 200 in 57ms
+ GET / 200 in 307ms
+ GET /api/sessions 200 in 183ms
+ GET /api/config 200 in 268ms
+ GET /api/files?path=%2Fmnt%2Fc%2FUsers%2FGhazali%2FDownloads%2FGLM-CLI-window 200 in 166ms
+ GET /favicon.ico 200 in 113ms
+ GET / 200 in 146ms
+ GET /api/sessions 200 in 75ms
+ GET /api/config 200 in 90ms
+ GET /api/files?path=%2Fmnt%2Fc%2FUsers%2FGhazali%2FDownloads%2FGLM-CLI-window 200 in 76ms
+ GET /favicon.ico 200 in 49ms
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:4000
+> Socket.IO server running at ws://0.0.0.0:4000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 17.8s (988 modules)
+ GET / 200 in 20731ms
+ ○ Compiling /api/config ...
+ ✓ Compiled /favicon.ico in 4.1s (999 modules)
+ GET /favicon.ico 200 in 3000ms
+ GET /api/sessions 200 in 5141ms
+ GET /api/config 200 in 5155ms
+ ○ Compiling /api/files ...
+ ✓ Compiled /api/files in 2.3s (1001 modules)

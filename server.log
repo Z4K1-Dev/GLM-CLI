@@ -1,0 +1,9 @@
+> Ready on http://0.0.0.0:4000
+> Socket.IO server running at ws://0.0.0.0:4000/api/socketio
+[2025-09-25T16:35:23.163Z] [INFO] [AIManager] AI Manager initialized with model: glm-4.5-air
+[2025-09-25T16:36:01.005Z] [INFO] [AIManager] AI response generated
+{
+  "model": "glm-4.5-air",
+  "tokens": 1761,
+  "cost": 0.08805
+}
